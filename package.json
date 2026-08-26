@@ -1,0 +1,21 @@
+{
+  "name": "weekly-storefront-digest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/digest_service.ts",
+    "start": "tsx src/digest_service.ts",
+    "schedule": "tsx scripts/register_digest.ts",
+    "test": "tsx --test test/digest_selection.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
